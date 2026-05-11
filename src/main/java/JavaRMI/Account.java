@@ -1,13 +1,14 @@
 package JavaRMI;
 
 import java.util.HashMap;
+import java.util.concurrent.ConcurrentHashMap;
 
 public class Account {
     private int id;
     private String owner;
     private float balance;
 
-    public static HashMap<Integer, Account> accountList = new HashMap<>();
+    public static ConcurrentHashMap<Integer, Account> accountList = new ConcurrentHashMap<>();
 
     public Account(int id, String owner, int balance) {
         this.id = id;
